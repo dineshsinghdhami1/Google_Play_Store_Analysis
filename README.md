@@ -219,6 +219,6 @@ Google-Play-Store-Analytics/
 **Dinesh Singh Dhami**
 
 - Website: https://dineshsinghdhami.com.np
-- GitHub: https://github.com/dineshsinghdhami
-- LinkedIn: https://www.linkedin.com/in/dineshsinghdhami2
-- Email: dineshdhamidn@gmail.com
+- GitHub: https://github.com/dineshsinghdhami1
+- LinkedIn: https://www.linkedin.com/in/dineshsinghdhami1
+- Email: dineshsinghdhamidsd@gmail.com
